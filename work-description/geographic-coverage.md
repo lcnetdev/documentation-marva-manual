@@ -2,7 +2,7 @@
 
 ## Scope
 
-This component is used to record the geographic coverage of a Work. The geographic coverage is usually based on the geographic headings or subdivisions added in the [Subjects](subjects.md) component. Marva pulls geographic codes from the MARC 043 field in geographic name authority and subject authority records in ID.LOC.GOV.
+This component is used to record the geographic coverage of a Work. The geographic coverage is usually based on the geographic headings or subdivisions added in the [Subjects](subjects.md) component. Marva pulls geographic codes for the MARC 043 field from geographic name authority and subject authority records in ID.LOC.GOV.
 
 ## Folio / MARC
 
@@ -44,6 +44,6 @@ Some authority records for regions in LCSH will have 043 (GAC) fields that will 
 
 ![Geographic coverage showing Great Basin region with MARC output](../images/page036_img02.png)
 
-If you encounter an LCSH regional heading (not the free-floating use of Region with an existing place name in the LCNAF or in LCSH), and that regional heading does not contain 043 (GAC) fields, please report this to NetDev or to PTCP so that the GACs can be added to the authority record in ID.LOC.GOV.
+If you encounter an LCSH regional heading (not the free-floating use of Region with an existing place name in the LCNAF or in LCSH), and that regional heading does not contain 043 (GAC) fields, please report this to NDMSO or to PTCP so that the GACs can be added to the authority record in ID.LOC.GOV.
 
 [Back to Table of Contents](../index.md)
