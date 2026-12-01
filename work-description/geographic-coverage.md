@@ -16,7 +16,7 @@ Although in the 043 field in Folio / MARC, codes are recorded in a structured wa
 - `e-ur---`
 - `a-cc---`
 
-in Marva, the lookup in Search LCNAF or LCSH will look for the authority records for the places. Search for the authorized access point forms of the place(s). Do not search using the MARC 043 Geographic Area Codes.
+In Marva, the lookup in Search LCNAF or LCSH will look for the authority records for the places. Search for the authorized access point forms of the place(s). Do not search using the MARC 043 Geographic Area Codes.
 
 ![Geographic coverage search interface showing LCNAF Geographic and LCSH Geographic tabs with search for "illinois"](../images/page034_img01.png)
 
