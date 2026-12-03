@@ -2,11 +2,11 @@
 
 ## Scope
 
-This area is used for the Title Proper of the Work.
+This area is used for the Title, Variant title, and Parallel title of the Work.
 
 ## Folio / MARC
 
-- 245 field
+- 245, 246 fields
 
 ## Work Title
 
@@ -33,10 +33,11 @@ In Folio, this is 245 indicator 2.
 Transcribe the Title Proper. This is a literal value so there is no lookup.
 ![Title information showing title "The wisdom of coaching" with non-sort character count 4](../images/image-1776803105950.png)
 
-## July 2025 Best Practice for Recording Parallel Titles and Variant Titles
+## Best Practice for Recording Parallel Titles and Variant Titles
 
 If you want to record a Parallel title or a Variant title that is different from the Preferred title for Work, you can add new Work Title information components for the titles. Do not use ISBD punctuation. All Parallel titles should be recorded as variant titles. Keep in mind that titles associated with a location, such as Spine title, Caption title, or Binder title, are more appropriate as Instance Title variants.
 
+![Condensed Title information templates showing three parallel titles for one work](../images/image-1796333231096.png)
 ## Title: Lightning Bolt Menu
 
 Clicking on the lightning bolt button in the far right of a field will open a menu with options:
