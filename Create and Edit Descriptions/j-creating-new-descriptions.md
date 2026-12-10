@@ -1,10 +1,8 @@
 # Creating New Descriptions
 
-Before July 2025, Marva could only work with an existing MARC bibliographic record in the MARC ILS (Voyager, and for a short time starting on June 30, 2025, Folio). This was because Marva required a local system identifier for the MARC bibliographic record to facilitate import, matching, and overlaying the original MARC record with the Modern MARC record.
+Since July 2025, "native" BIBFRAME descriptions can be created in Marva. Marva can be used as the sole cataloging interface for new descriptions.
 
-In July 2025, functionality was added to Marva to allow "native" BIBFRAME descriptions (origbf) to be created in Marva. This functionality will allow Marva to be used as the sole cataloging interface for new descriptions.
-
-There is no limit on the level of bibliographic descriptions that can be created natively in Marva, as long as the format is approved for use in Marva. For example, as of July 2025, only monographic resources are being described in Marva. So any monograph resource that is not represented already by a MARC record in Folio can be described directly in Marva -- IBC description, resource description, completely-cataloged description, etc.
+There is no limit on the level of bibliographic descriptions that can be created natively in Marva, as long as the format is approved for use in Marva. Any monograph resource that is not represented already by a MARC record in Folio can be described directly in Marva -- IBC description, resource description, completely-cataloged description, etc.
 
 ## Creating a New Description from a Template
 
@@ -55,12 +53,10 @@ Save, Validate, Post. Send to Folio by clicking on the Open in LCAP icon in Marv
 
 ![LCAP Productivity Apps showing Open in QuickMarc Editor (New Record) button with Source BF record displayed](../images/page191_img01.png)
 
-Open in QuickMarc Editor (New Record) and add 906, 925, and 955 data. Use origbf for the 906 subfield $c value.
-
-![QuickMARC Editor fields showing 906, 925, and 955 entries for origbf records](../images/page191_img02.png)
+Open in QuickMarc Editor (New Record) and add 906, 925, and 955 data. Use orignew for the 906 subfield $c value.
 
 ```
-906    $a 0 $b ibc $c origbf $d 3 $e ncip $f 20 $g y-gencatlg
+906    $a 0 $b ibc $c orignew $d 3 $e ncip $f 20 $g y-gencatlg
 925 0  $a acquire $b 1 shelf copies $x policy default
 955    $b jr03 2025-07-10 origbf
 ```
