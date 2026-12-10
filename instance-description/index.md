@@ -25,8 +25,7 @@ The Instance Description section of Marva covers BIBFRAME elements related to th
 | [Access Policy](access-policy.md) | Record access and use restrictions | 506, 540 |
 | [URL of Instance](url-of-instance.md) | Record electronic access URL | 856 |
 | [Projected Publication Date](projected-publication-date.md) | Record projected publication date for CIP | 263 |
-| [Admin Metadata](admin-metadata.md) | Pre-populated administrative metadata | Ldr/17, Ldr/18, 040 |
-
+| [Admin Metadata](../admin-metadata/index.md) | Administrative metadata | Leader, 001, 040, 042 |
 ---
 
 [Back to Table of Contents](../index.md)
