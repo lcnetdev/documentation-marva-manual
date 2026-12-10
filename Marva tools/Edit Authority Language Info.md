@@ -86,6 +86,10 @@ When a variant is added from either method, an input for the 670 will appear tow
 
 You can remove the field with the delete button to the right of the input. If the field is left with only `$a` or it is deleted, the 670 will not be added to the MARC record. 
 
+You can also add the title information to the 670 from the button on the right
+
+![Title button pointing to the added title](../images/image-1796916852097.png)
+
 ### Deleting a Variant
 
 If you need to remove an entire variant, delete everything from the input.
