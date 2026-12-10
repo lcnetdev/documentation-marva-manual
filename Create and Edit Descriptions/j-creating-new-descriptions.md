@@ -58,7 +58,7 @@ Open in QuickMarc Editor (New Record) and add 906, 925, and 955 data. Use origne
 ```
 906    $a 0 $b ibc $c orignew $d 3 $e ncip $f 20 $g y-gencatlg
 925 0  $a acquire $b 1 shelf copies $x policy default
-955    $b jr03 2025-07-10 origbf
+955    $b jr03 2025-07-10 orignew
 ```
 
 ---
