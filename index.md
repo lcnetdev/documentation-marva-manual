@@ -35,6 +35,7 @@ Marva tools
 Create and Edit Descriptions
 work-description
 instance-description
+admin-metadata
 Reference
 hidden
 -->
