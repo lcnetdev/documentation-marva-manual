@@ -20,6 +20,6 @@ This will show what actions were taken on accounts that match your identifier:
 Some things to keep in mind:
 
 - There may be multiple eNumbers if the same LCCN was loaded multiple times
-- Some actions start off without a LCCN (like create a new origbf record) the system will try to match LCCNs added later to earlier pre-LCCN actions
+- Some actions start without an LCCN (like create a new record) the system will try to match LCCNs added later to earlier pre-LCCN actions
 - These are just actions that happen inside Marva not FOLIO
 - Data only started on Wed March 11 2026. No historical data before that.
