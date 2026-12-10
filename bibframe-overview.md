@@ -30,7 +30,7 @@ When a MARC record with subfield $5 DLC is brought into Marva for editing, the v
 
 When a Modern MARC record is generated from a description in Marva that has information in the Item record, the information will map back to MARC in regular MARC bibliographic fields, including the $5 DLC data.
 
-When creating a native description (origbf) in Marva, if you want to record information that is specific to LC, create an Item record to add this information, if an Item record does not already exist.
+When creating a native description in Marva, if you want to record information that is specific to LC, create an Item record to add this information, if an Item record does not already exist.
 
 ---
 
