@@ -2,24 +2,26 @@
 
 The Instance Description section of Marva covers BIBFRAME elements related to the physical or digital manifestation of a resource. Below are all the components available in the Instance Description.
 
+*: Official RDA contains thousands of elements and over 10,000 options. The element links below provide some basic reference and possible initial check points for related cataloging policy. Continue to check resources beyond the Toolkit, including the relevant application profile and metadata guidance documents, to answer cataloging questions.
+
 ## Components
 
-
-| BIBFRAME Component | Description | MARC Field(s) |
-|-----------|-------------|----------------|
-| [Title Information](title-information.md) | Transcribe title information from the Instance | 245, 246 |
-| [Title Information: Best Practice for Non-Latin Titles](title-non-latin.md) | Guidance on recording titles in non-Latin scripts |
-| [Statement of Responsibility](statement-of-responsibility.md) | Transcribe statement of responsibility | 245 $c |
-| [Edition Statement](edition-statement.md) | Transcribe edition statement | 250 |
-| [Provision Activity](provision-activity.md) | Record Publication, Production, Distribution, and Manufacture data | 264, 260, 008 |
-| [Copyright Date](copyright-date.md) | Record copyright date | 264 |
-| [Mode of Issuance](mode-of-issuance.md) | Categorization of how an Instance is issued | Ldr/07 |
-| [Identifiers](identifiers.md) | LCCN, ISBN, OCLC number, and other identifiers | 010, 020, 024, 035 |
-| [Notes about the Instance](notes-about-instance.md) | Record notes related to the Instance | 5XX |
-| [Supplementary Content URL](supplementary-content-url.md) | Record supplementary online content URLs | 856 |
-| [Immediate Source of Acquisition Note](acquisition-note.md) | Acquisition note guidance | 541 |
-| [Media Type](media-type.md) | Record the media type | 337 |
-| [Physical Description](physical-description.md) | Record extent and other physical details | 300 |
+| BIBFRAME Component | Description | MARC Field(s) | Official RDA * |
+|-----------|-------------|----------------|----------------|
+| [Title Information](title-information.md) | Transcribe title information from the Instance | 245, 246 | [Manifestation > title of manifestation](https://access.rdatoolkit.org/Content/ContentById/5495abda-6510-49bd-9a21-70165d2c88ce) <br> [Manifestation > title proper](https://access.rdatoolkit.org/en-US_ala-4b9291c5-f525-37fd-b661-c469e763ce8a) <br> [Manifestation > variant title of manifestation](https://access.rdatoolkit.org/en-US_ala-f8142e73-8120-32a4-909a-e1c5b691e3e0) |
+| [Title Information: Best Practice for Non-Latin Titles](title-non-latin.md) | Guidance on recording titles in non-Latin scripts | | [Guidance on normalized transcription > Language and script](https://access.rdatoolkit.org/en-US_ala-914685cb-0fa2-394d-a0a2-16e537eb586a/p_wgz_kdl_t2b) |
+| [Statement of Responsibility](statement-of-responsibility.md) | Transcribe statement of responsibility | 245 $c | [Manifestation > statement of responsibility](https://access.rdatoolkit.org/en-US_ala-a39c4ac1-03cb-351b-8868-f64d7dd16de4) |
+| [Edition Statement](edition-statement.md) | Transcribe edition statement | 250 | [Manifestation > edition statement](https://access.rdatoolkit.org/en-US_ala-fbd459c0-2eff-3c1f-a983-6cf86b379574) |
+| [Provision Activity](provision-activity.md) | Record Publication, Production, Distribution, and Manufacture data | 264, 260, 008 | [Manifestation > publication statement](https://access.rdatoolkit.org/en-US_ala-0f7b5665-dec5-371a-8b7b-d49f1c5080a7) <br> [Manifestation > production statement](https://access.rdatoolkit.org/en-US_ala-bd937d2a-f635-317d-8cd5-0e1811f70725) <br> [Manifestation > manufacture statement](https://access.rdatoolkit.org/en-US_ala-426f9771-5684-39eb-bbeb-82a4a9a8e336) |
+| [Copyright Date](copyright-date.md) | Record copyright date | 264 | [Manifestation > copyright date](https://access.rdatoolkit.org/en-US_ala-452cb3af-3c8e-3c20-8d59-2362ad325a09) |
+| [Mode of Issuance](mode-of-issuance.md) | Categorization of how an Instance is issued | Ldr/07 | [Manifestation > mode of issuance](https://access.rdatoolkit.org/en-US_ala-11f6e100-836f-3c70-9ab0-99714519a179) |
+| [Identifiers](identifiers.md) | LCCN, ISBN, OCLC number, and other identifiers | 010, 020, 024, 035 | [Manifestation > identifier for manifestation](https://access.rdatoolkit.org/en-US_ala-95f6a60f-3d2b-32d8-9486-cf810708d4ba) |
+| [Notes about the Instance](notes-about-instance.md) | Record notes related to the Instance | 5XX | [Manifestation > note on manifestation](https://access.rdatoolkit.org/en-US_ala-2f069b6a-bc80-3498-ba25-28ec7d8672c2) |
+| [Supplementary Content URL](supplementary-content-url.md) | Record supplementary online content URLs | 856 | [Manifestation > also issued as](https://access.rdatoolkit.org/en-US_ala-b63395e4-bf33-38a4-bcb6-7f60c9698552) <br> [Manifestation > digital transfer of manifestation](https://access.rdatoolkit.org/en-US_ala-8fed2726-0d36-3a09-9745-88901df4e443) <br> [Manifestation > electronic reproduction of manifestation](https://access.rdatoolkit.org/en-US_ala-e85714dd-247d-39d7-8631-5322ac924afd) |
+| [Immediate Source of Acquisition Note](acquisition-note.md) | Acquisition note guidance | 541 | [Item > immediate source of acquisition of item](https://access.rdatoolkit.org/en-US_ala-ef984a87-0876-3e6b-9d71-3d0dfe068767) |
+| [Media Type](media-type.md) | Record the media type | 337 | [Manifestation > media type](https://access.rdatoolkit.org/en-US_ala-aa1e8ea8-5d01-3ff4-bb86-81f00f916c27) |
+| [Physical Description](physical-description.md) | Record extent and other physical details | 300 | [Manifestation > extent of manifestation](https://access.rdatoolkit.org/en-US_ala-8754c7a9-c38c-3735-9cf9-865df717f81b) |
+| Technical details | Documentation to come for sound and video recordings | 34X | [Manifestation > recording medium](https://access.rdatoolkit.org/en-US_ala-59a025f2-6638-3530-80ed-c48bc5eb3041) <br> [Manifestation > projection speed](https://access.rdatoolkit.org/en-US_ala-bd206bf1-d3a9-3997-9f63-f4ac9604ad49) <br> [Manifestation > tape configuration](https://access.rdatoolkit.org/en-US_ala-4fd3e12c-7747-3fa4-959f-dd95bbc8ed07) <br> [Manifestation > production method](https://access.rdatoolkit.org/en-US_ala-9bdf25b8-f2f7-31d1-a3a0-7f416e4bc667) <br> [Manifestation > reduction ratio](https://access.rdatoolkit.org/en-US_ala-16fa4f4c-2aef-3866-bbb4-bb0e64422fff) <br> [Manifestation > recording medium](https://access.rdatoolkit.org/en-US_ala-59a025f2-6638-3530-80ed-c48bc5eb3041) <br> [Manifestation > configuration of playback channels](https://access.rdatoolkit.org/en-US_ala-7cb146ef-9c62-339a-81cc-5933432c07dd) <br> [Manifestation > base material](https://access.rdatoolkit.org/en-US_ala-f96b31a0-8dd8-324c-a2e7-28f9540f665e) <br> [Manifestation > track configuration](https://access.rdatoolkit.org/en-US_ala-1e9b6a29-1273-34fb-8b35-1f4ae8405fba) <br> [Manifestation > applied material](https://access.rdatoolkit.org/en-US_ala-ca5c2d63-34dc-35c3-8033-71d949c4419d) <br> [Manifestation > emulsion on microfilm and microfiche](https://access.rdatoolkit.org/en-US_ala-865a677b-d1d3-3fc5-b9d9-22faab8ec595) <br> [Manifestation > video format](https://access.rdatoolkit.org/en-US_ala-e7f24346-deb1-3993-848f-fc26373bc931) <br> [Manifestation > layout](https://access.rdatoolkit.org/en-US_ala-9f019737-be7b-32e0-b5ca-9604d2bc4255) <br> [Manifestation > video characteristic](https://access.rdatoolkit.org/en-US_ala-59b0a481-ac1d-3ad8-8cc0-a446155581fc) <br> [Manifestation > projection characteristics of motion picture film](https://access.rdatoolkit.org/en-US_ala-de3a6b19-6aa8-30ca-9f22-cdd5913adfd4) |
 | [Dimensions](dimensions.md) | Record dimensions of the Instance | 300 $c |
 | [Carrier Type](carrier-type.md) | Record the carrier type | 338 |
 | [Access Policy](access-policy.md) | Record access and use restrictions | 506, 540 |
